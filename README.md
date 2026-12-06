@@ -6,11 +6,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=MysticKrameNine&label=Profile%20views&color=0e75b6&style=flat" alt="MysticKrameNine" /> </p>
 
-- 🔭 I’m currently working on [Women Flow Mobile App](https://github.com/MysticKrameNine/WomenFlow)
-
-- 🌱 I’m currently learning **Bug Bounty Hunting and Data Analytics**
-
-- 💬 Ask me about **Java, React & Mobile App Security ^^**
+- 🌱 Ask me about **Java, Data Analytics & Mobile App Security ^^**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
