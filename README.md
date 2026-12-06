@@ -6,7 +6,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=MysticKrameNine&label=Profile%20views&color=0e75b6&style=flat" alt="MysticKrameNine" /> </p>
 
-- 🌱 Ask me about **Java, Data Analytics & Mobile App Security **
+- 🌱 Ask me about **Java, Data Analytics & Mobile App Security**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
