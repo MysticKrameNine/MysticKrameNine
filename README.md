@@ -4,13 +4,14 @@
 
 <img align="right" alt="Ikrame coding.." width="380" src="https://i.pinimg.com/originals/b2/80/b6/b280b67696c1a7d17a6d26e46ff9f254.gif">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C792EA&vCenter=true&width=430&lines=Software+%26+Infrastructure+Engineer;Cybersecurity+enthusiast+%F0%9F%94%90;Keeping+systems+alive+%E2%9A%99%EF%B8%8F" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=C792EA&vCenter=true&width=430&lines=Cybersecurity+Engineer+%F0%9F%9B%A1%EF%B8%8F;Infrastructure+for+critical+systems+%E2%9A%99%EF%B8%8F;OSCP+in+progress+%F0%9F%94%90" alt="typing intro" />
 
 <br/><br/>
 
-💻 Engineer with a French CS degree, in love with **stable & secure systems**  
+🛡️ **Cybersecurity engineer** — ANSSI-certified engineering degree (SecNumEdu 🇫🇷)  
+⚙️ I build and run **high-availability systems where downtime isn't an option**  
 🔐 Ask me about **Linux, Java & Mobile App Security**  
-🌱 Always learning — currently deep into **offensive security**  
+🎯 Currently on the **OSCP** path — deep into offensive security  
 
 <br/>
 
