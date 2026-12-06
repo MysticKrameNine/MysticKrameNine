@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-🛡️ **Cybersecurity engineer** - ANSSI-certified engineering degree (SecNumEdu 🇫🇷)  
+🛡️ **Cybersecurity engineer** - ANSSI certified engineering degree :SecNumEdu 🇫🇷  
 🔐 Ask me about **Linux, Java & Mobile App Security**  
 🎯 Currently deep into offensive security  
 
