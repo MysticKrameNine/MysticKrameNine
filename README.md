@@ -8,10 +8,9 @@
 
 <br/><br/>
 
-🛡️ **Cybersecurity engineer** — ANSSI-certified engineering degree (SecNumEdu 🇫🇷)  
-⚙️ I build and run **high-availability systems where downtime isn't an option**  
+🛡️ **Cybersecurity engineer** - ANSSI-certified engineering degree (SecNumEdu 🇫🇷)  
 🔐 Ask me about **Linux, Java & Mobile App Security**  
-🎯 Currently on the **OSCP** path — deep into offensive security  
+🎯 Currently deep into offensive security  
 
 <br/>
 
