@@ -1,7 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6c3fb5,100:c792ea&height=120&section=header" alt=""/>
 
 <h1>Hi, I'm Ikrame ✦</h1>
-<p><i>Happy you're here — take a look around 💜</i></p>
 
 <img align="right" alt="Ikrame coding.." width="380" src="https://i.pinimg.com/originals/b2/80/b6/b280b67696c1a7d17a6d26e46ff9f254.gif">
 
