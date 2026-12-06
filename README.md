@@ -1,4 +1,6 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6c3fb5,100:c792ea&height=160&section=header&text=Hi,%20I'm%20Ikrame%20✦&fontColor=ffffff&fontSize=40&fontAlignY=38&animation=fadeIn" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6c3fb5,100:c792ea&height=120&section=header" alt=""/>
+
+<h1>Hi, I'm Ikrame ✦</h1>
 
 <img align="right" alt="Ikrame coding.." width="380" src="https://i.pinimg.com/originals/b2/80/b6/b280b67696c1a7d17a6d26e46ff9f254.gif">
 
@@ -39,11 +41,7 @@
   <img src="https://streak-stats.demolab.com?user=MysticKrameNine&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 </p>
 
-<h3>✦ Contribution activity</h3>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MysticKrameNine&bg_color=1a1b27&color=c792ea&line=6c3fb5&point=ffffff&area=true&area_color=6c3fb5&hide_border=true&radius=12" alt="Contribution graph" />
-</p>
+<h3>✦ Contribution snake</h3>
 
 <p align="center">
   <picture>
